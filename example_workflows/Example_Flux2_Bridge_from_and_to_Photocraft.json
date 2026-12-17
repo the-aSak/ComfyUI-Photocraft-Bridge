@@ -1,8 +1,8 @@
 {
   "id": "62488cc5-f963-44e8-9b4d-8fcf935ee069",
   "revision": 0,
-  "last_node_id": 241,
-  "last_link_id": 501,
+  "last_node_id": 242,
+  "last_link_id": 502,
   "nodes": [
     {
       "id": 202,
@@ -124,7 +124,7 @@
           "widget": {
             "name": "noise_seed"
           },
-          "link": 483
+          "link": 502
         },
         {
           "label": "resize_megapixels",
@@ -167,15 +167,15 @@
         }
       ],
       "widgets_values": [
-        "Remove the woman's shirt, exposing a nude upper body.",
+        "Correct colors, contrast, brightness, and exposure.",
         334188085800884,
         7,
         2
       ],
       "widgets_values_named": {
-        "text": "Remove the woman's shirt, exposing a nude upper body.",
+        "text": "Correct colors, contrast, brightness, and exposure.",
         "noise_seed": 334188085800884,
-        "steps": 7,
+        "steps": 24,
         "megapixels": 2
       }
     },
@@ -513,42 +513,6 @@
       }
     },
     {
-      "id": 232,
-      "type": "SeedNode",
-      "pos": [
-        443.4815297072378,
-        672.8286475288272
-      ],
-      "size": [
-        296.7486499628742,
-        82
-      ],
-      "flags": {},
-      "order": 2,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "SeedNode"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "seed",
-          "type": "INT",
-          "links": [
-            483
-          ]
-        }
-      ],
-      "widgets_values": [
-        1,
-        "fixed"
-      ],
-      "widgets_values_named": {
-        "seed": 1,
-        "control_after_generate": "fixed"
-      }
-    },
-    {
       "id": 233,
       "type": "PreviewImage",
       "pos": [
@@ -588,21 +552,21 @@
         -101.48750634575364
       ],
       "size": [
-        353.5399180010329,
+        409.42243130417336,
         297.0716186523438
       ],
       "flags": {},
-      "order": 3,
+      "order": 2,
       "mode": 0,
       "properties": {},
       "inputs": [],
       "outputs": [],
       "title": "Models",
       "widgets_values": [
-        "flux-2-klein-9b.safetensors \n(or any quantization, really, fp8 works well)\nfrom the official Repo:\n\nhttps://huggingface.co/black-forest-labs/FLUX.2-klein-9B/\n -> models/diffusion_models\n\nfrom https://huggingface.co/Comfy-Org/Flux-2-Klein-9B : \nqwen_3_8b.safetensors or \nqwen_3_8b_fp8mixed.safetensors\n -> models/text-encoders\n\nflux2-vae.safetensors (or flux_2_ae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/ComfyCrispen/edit_lora/\nf2k_9B_lcs_consist_20260415.safetensors\n -> models/loras\n\nas well as ComfyUI nodes:\n- RMBG\n- rgthree"
+        "flux-2-klein-9b.safetensors \n(or any quantization, really, fp8 works well. Or use a Turbo model without any LoRA.)\nfrom the official Repo:\n\nhttps://huggingface.co/black-forest-labs/FLUX.2-klein-9B/\n -> models/diffusion_models\n\nfrom https://huggingface.co/Comfy-Org/Flux-2-Klein-9B : \nqwen_3_8b.safetensors or \nqwen_3_8b_fp8mixed.safetensors\n -> models/text_encoders\n\nflux2-vae.safetensors (or flux_2_ae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/ComfyCrispen/edit_lora/\nf2k_9B_lcs_consist_20260415.safetensors\n -> models/loras\n\nas well as ComfyUI nodes:\n- RMBG: https://github.com/1038lab/ComfyUI-RMBG\n- rgthree: https://github.com/rgthree/rgthree-comfy\n- Inpaint Crop&Stitch: https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch"
       ],
       "widgets_values_named": {
-        "text": "flux-2-klein-9b.safetensors \n(or any quantization, really, fp8 works well)\nfrom the official Repo:\n\nhttps://huggingface.co/black-forest-labs/FLUX.2-klein-9B/\n -> models/diffusion_models\n\nfrom https://huggingface.co/Comfy-Org/Flux-2-Klein-9B : \nqwen_3_8b.safetensors or \nqwen_3_8b_fp8mixed.safetensors\n -> models/text-encoders\n\nflux2-vae.safetensors (or flux_2_ae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/ComfyCrispen/edit_lora/\nf2k_9B_lcs_consist_20260415.safetensors\n -> models/loras\n\nas well as ComfyUI nodes:\n- RMBG\n- rgthree"
+        "text": "flux-2-klein-9b.safetensors \n(or any quantization, really, fp8 works well)\nfrom the official Repo:\n\nhttps://huggingface.co/black-forest-labs/FLUX.2-klein-9B/\n -> models/diffusion_models\n\nfrom https://huggingface.co/Comfy-Org/Flux-2-Klein-9B : \nqwen_3_8b.safetensors or \nqwen_3_8b_fp8mixed.safetensors\n -> models/text_encoders\n\nflux2-vae.safetensors (or flux_2_ae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/ComfyCrispen/edit_lora/\nf2k_9B_lcs_consist_20260415.safetensors\n -> models/loras\n\nas well as ComfyUI nodes:\n- RMBG: https://github.com/1038lab/ComfyUI-RMBG\n- rgthree: https://github.com/rgthree/rgthree-comfy\n- Inpaint Crop&Stitch: https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch"
       },
       "color": "#222",
       "bgcolor": "#000"
@@ -653,12 +617,12 @@
         }
       ],
       "widgets_values": [
-        "Flux.2\\f2k_9B_lcs_consist_20260415.safetensors",
+        "f2k_9B_lcs_consist_20260415.safetensors",
         1,
         1
       ],
       "widgets_values_named": {
-        "lora_name": "Flux.2\\f2k_9B_lcs_consist_20260415.safetensors",
+        "lora_name": "f2k_9B_lcs_consist_20260415.safetensors",
         "strength_model": 1,
         "strength_clip": 1
       }
@@ -675,7 +639,7 @@
         58
       ],
       "flags": {},
-      "order": 4,
+      "order": 3,
       "mode": 0,
       "properties": {
         "Node name for S&R": "VAELoader",
@@ -707,10 +671,10 @@
         }
       ],
       "widgets_values": [
-        "flux_2_ae.safetensors"
+        "flux2-vae.safetensors"
       ],
       "widgets_values_named": {
-        "vae_name": "flux_2_ae.safetensors"
+        "vae_name": "flux2-vae.safetensors"
       }
     },
     {
@@ -725,7 +689,7 @@
         82
       ],
       "flags": {},
-      "order": 5,
+      "order": 4,
       "mode": 0,
       "properties": {
         "Node name for S&R": "UNETLoader",
@@ -757,11 +721,11 @@
         }
       ],
       "widgets_values": [
-        "flux-2-klein-9b-fp8.safetensors",
+        "flux-2-klein-base-9b-fp8.safetensors",
         "default"
       ],
       "widgets_values_named": {
-        "unet_name": "flux-2-klein-9b-fp8.safetensors",
+        "unet_name": "flux-2-klein-base-9b-fp8.safetensors",
         "weight_dtype": "default"
       }
     },
@@ -777,7 +741,7 @@
         106
       ],
       "flags": {},
-      "order": 6,
+      "order": 5,
       "mode": 0,
       "properties": {
         "Node name for S&R": "CLIPLoader"
@@ -793,14 +757,50 @@
         }
       ],
       "widgets_values": [
-        "Qwen3-8B-FP8-native-bf16-Flux2.safetensors",
+        "qwen_3_8b.safetensors",
         "flux2",
         "default"
       ],
       "widgets_values_named": {
-        "clip_name": "Qwen3-8B-FP8-native-bf16-Flux2.safetensors",
+        "clip_name": "qwen_3_8b.safetensors",
         "type": "flux2",
         "device": "default"
+      }
+    },
+    {
+      "id": 242,
+      "type": "SeedNode",
+      "pos": [
+        456.855854688675,
+        685.9518909135521
+      ],
+      "size": [
+        270,
+        82
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SeedNode"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "seed",
+          "type": "INT",
+          "links": [
+            502
+          ]
+        }
+      ],
+      "widgets_values": [
+        2,
+        "increment"
+      ],
+      "widgets_values_named": {
+        "seed": 2,
+        "control_after_generate": "increment"
       }
     }
   ],
@@ -894,14 +894,6 @@
       "STRING"
     ],
     [
-      483,
-      232,
-      0,
-      75,
-      6,
-      "INT"
-    ],
-    [
       495,
       236,
       1,
@@ -948,6 +940,14 @@
       228,
       2,
       "MASK"
+    ],
+    [
+      502,
+      242,
+      0,
+      75,
+      6,
+      "INT"
     ]
   ],
   "groups": [],
@@ -958,8 +958,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 241,
-          "lastLinkId": 501,
+          "lastNodeId": 242,
+          "lastLinkId": 502,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -2856,8 +2856,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 5,
-          "lastNodeId": 241,
-          "lastLinkId": 501,
+          "lastNodeId": 242,
+          "lastLinkId": 502,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -3208,10 +3208,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 1.4641000000000006,
+      "scale": 1.4641000000000013,
       "offset": [
-        786.6466084784649,
-        291.04722393758914
+        698.5744594090784,
+        309.24972516595824
       ]
     }
   },

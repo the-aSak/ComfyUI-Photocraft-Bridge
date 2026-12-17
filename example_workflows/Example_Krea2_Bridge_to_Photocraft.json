@@ -199,8 +199,8 @@
         "ver": "0.25.0",
         "models": [
           {
-            "name": "krea2_turbo_fp8_scaled.safetensors",
-            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_turbo_fp8_scaled.safetensors",
+            "name": "krea2_raw_fp8_scaled.safetensors",
+            "url": "https://huggingface.co/Comfy-Org/Krea-2/resolve/main/diffusion_models/krea2_raw_fp8_scaled.safetensors",
             "directory": "diffusion_models"
           }
         ]
@@ -706,10 +706,10 @@
       "outputs": [],
       "title": "Models",
       "widgets_values": [
-        "krea2_raw_fp8_scaled.safetensors\nfrom the official Repo:\nhttps://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models\n -> models/diffusion_models\n\nqwen3vl_4b_fp8_scaled.safetensors (https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors) \n -> models/text-encoders\n\nqwen_image_vae.safetensors (https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/TheDivergentAI/Krea2-Turbo-Distill-8step-LoRA:\n krea2_turbo_distill_8step_r256.safetensors\n -> models/loras\n\n...or use a Turbo model of your choice w/o any LoRA."
+        "krea2_raw_fp8_scaled.safetensors\nfrom the official Repo:\nhttps://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models\n -> models/diffusion_models\n\nqwen3vl_4b_fp8_scaled.safetensors (https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors) \n -> models/text_encoders\n\nqwen_image_vae.safetensors (https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/TheDivergentAI/Krea2-Turbo-Distill-8step-LoRA:\n krea2_turbo_distill_8step_r256.safetensors\n -> models/loras\n\n...or use a Turbo model of your choice w/o any LoRA."
       ],
       "widgets_values_named": {
-        "text": "krea2_raw_fp8_scaled.safetensors\nfrom the official Repo:\nhttps://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models\n -> models/diffusion_models\n\nqwen3vl_4b_fp8_scaled.safetensors (https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors) \n -> models/text-encoders\n\nqwen_image_vae.safetensors (https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/TheDivergentAI/Krea2-Turbo-Distill-8step-LoRA:\n krea2_turbo_distill_8step_r256.safetensors\n -> models/loras\n\n...or use a Turbo model of your choice w/o any LoRA."
+        "text": "krea2_raw_fp8_scaled.safetensors\nfrom the official Repo:\nhttps://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models\n -> models/diffusion_models\n\nqwen3vl_4b_fp8_scaled.safetensors (https://huggingface.co/Comfy-Org/Krea-2/resolve/main/text_encoders/qwen3vl_4b_fp8_scaled.safetensors) \n -> models/text_encoders\n\nqwen_image_vae.safetensors (https://huggingface.co/Comfy-Org/Krea-2/resolve/main/vae/qwen_image_vae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/TheDivergentAI/Krea2-Turbo-Distill-8step-LoRA:\n krea2_turbo_distill_8step_r256.safetensors\n -> models/loras\n\n...or use a Turbo model of your choice w/o any LoRA."
       },
       "color": "#222",
       "bgcolor": "#000"
@@ -798,11 +798,11 @@
         }
       ],
       "widgets_values": [
-        "Krea 2\\krea2_turbo_distill_r256.safetensors",
+        "krea2_turbo_distill_8step_r256.safetensors",
         1
       ],
       "widgets_values_named": {
-        "lora_name": "Krea 2\\krea2_turbo_distill_r256.safetensors",
+        "lora_name": "krea2_turbo_distill_8step_r256.safetensors",
         "strength_model": 1
       }
     }
@@ -881,30 +881,6 @@
       "STRING"
     ],
     [
-      161,
-      94,
-      0,
-      57,
-      2,
-      "CONDITIONING"
-    ],
-    [
-      181,
-      56,
-      0,
-      57,
-      3,
-      "LATENT"
-    ],
-    [
-      162,
-      60,
-      0,
-      94,
-      0,
-      "CLIP"
-    ],
-    [
       381,
       195,
       0,
@@ -951,6 +927,30 @@
       57,
       1,
       "CONDITIONING"
+    ],
+    [
+      161,
+      94,
+      0,
+      57,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      181,
+      56,
+      0,
+      57,
+      3,
+      "LATENT"
+    ],
+    [
+      162,
+      60,
+      0,
+      94,
+      0,
+      "CLIP"
     ]
   ],
   "groups": [
