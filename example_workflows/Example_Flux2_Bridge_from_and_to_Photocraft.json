@@ -16,7 +16,7 @@
         258
       ],
       "flags": {},
-      "order": 7,
+      "order": 6,
       "mode": 0,
       "properties": {
         "Node name for S&R": "MaskPreview",
@@ -52,7 +52,7 @@
         297.0716186523438
       ],
       "flags": {},
-      "order": 11,
+      "order": 10,
       "mode": 0,
       "properties": {
         "cnr_id": "comfy-core",
@@ -119,14 +119,6 @@
           "link": 484
         },
         {
-          "name": "noise_seed",
-          "type": "INT",
-          "widget": {
-            "name": "noise_seed"
-          },
-          "link": 502
-        },
-        {
           "label": "resize_megapixels",
           "name": "megapixels",
           "type": "FLOAT",
@@ -169,13 +161,13 @@
       "widgets_values": [
         "Correct colors, contrast, brightness, and exposure.",
         334188085800884,
-        7,
+        8,
         2
       ],
       "widgets_values_named": {
         "text": "Correct colors, contrast, brightness, and exposure.",
         "noise_seed": 334188085800884,
-        "steps": 24,
+        "steps": 8,
         "megapixels": 2
       }
     },
@@ -191,7 +183,7 @@
         546.2128840675039
       ],
       "flags": {},
-      "order": 12,
+      "order": 11,
       "mode": 0,
       "properties": {
         "comparer_mode": "Slide",
@@ -341,7 +333,7 @@
         122
       ],
       "flags": {},
-      "order": 13,
+      "order": 12,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PhotocraftSendImage"
@@ -428,7 +420,7 @@
         238.01348680214858
       ],
       "flags": {},
-      "order": 8,
+      "order": 7,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewAny"
@@ -469,7 +461,7 @@
       "flags": {
         "collapsed": true
       },
-      "order": 10,
+      "order": 9,
       "mode": 0,
       "properties": {
         "Node name for S&R": "StringConcatenate"
@@ -524,7 +516,7 @@
         533.093647097753
       ],
       "flags": {},
-      "order": 14,
+      "order": 13,
       "mode": 0,
       "properties": {
         "Node name for S&R": "PreviewImage"
@@ -563,10 +555,10 @@
       "outputs": [],
       "title": "Models",
       "widgets_values": [
-        "flux-2-klein-9b.safetensors \n(or any quantization, really, fp8 works well. Or use a Turbo model without any LoRA.)\nfrom the official Repo:\n\nhttps://huggingface.co/black-forest-labs/FLUX.2-klein-9B/\n -> models/diffusion_models\n\nfrom https://huggingface.co/Comfy-Org/Flux-2-Klein-9B : \nqwen_3_8b.safetensors or \nqwen_3_8b_fp8mixed.safetensors\n -> models/text_encoders\n\nflux2-vae.safetensors (or flux_2_ae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/ComfyCrispen/edit_lora/\nf2k_9B_lcs_consist_20260415.safetensors\n -> models/loras\n\nas well as ComfyUI nodes:\n- RMBG: https://github.com/1038lab/ComfyUI-RMBG\n- rgthree: https://github.com/rgthree/rgthree-comfy\n- Inpaint Crop&Stitch: https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch"
+        "flux-2-klein-9b-fp8.safetensors\nfrom the official Repo:\nhttps://huggingface.co/black-forest-labs/FLUX.2-klein-9b-fp8\n -> models/diffusion_models\n\nfrom https://huggingface.co/Comfy-Org/Flux-2-Klein-9B : \nqwen_3_8b.safetensors or \nqwen_3_8b_fp8mixed.safetensors\n -> models/text_encoders\n\nflux2-vae.safetensors (or flux_2_ae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/ComfyCrispen/edit_lora/\nf2k_9B_lcs_consist_20260415.safetensors\n -> models/loras\n\nas well as ComfyUI nodes:\n- RMBG: https://github.com/1038lab/ComfyUI-RMBG\n- rgthree: https://github.com/rgthree/rgthree-comfy\n- Inpaint Crop&Stitch: https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch"
       ],
       "widgets_values_named": {
-        "text": "flux-2-klein-9b.safetensors \n(or any quantization, really, fp8 works well)\nfrom the official Repo:\n\nhttps://huggingface.co/black-forest-labs/FLUX.2-klein-9B/\n -> models/diffusion_models\n\nfrom https://huggingface.co/Comfy-Org/Flux-2-Klein-9B : \nqwen_3_8b.safetensors or \nqwen_3_8b_fp8mixed.safetensors\n -> models/text_encoders\n\nflux2-vae.safetensors (or flux_2_ae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/ComfyCrispen/edit_lora/\nf2k_9B_lcs_consist_20260415.safetensors\n -> models/loras\n\nas well as ComfyUI nodes:\n- RMBG: https://github.com/1038lab/ComfyUI-RMBG\n- rgthree: https://github.com/rgthree/rgthree-comfy\n- Inpaint Crop&Stitch: https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch"
+        "text": "flux-2-klein-9b-fp8.safetensors\nfrom the official Repo:\nhttps://huggingface.co/black-forest-labs/FLUX.2-klein-9b-fp8\n -> models/diffusion_models\n\nfrom https://huggingface.co/Comfy-Org/Flux-2-Klein-9B : \nqwen_3_8b.safetensors or \nqwen_3_8b_fp8mixed.safetensors\n -> models/text_encoders\n\nflux2-vae.safetensors (or flux_2_ae.safetensors)\n -> models/vae\n\nfrom https://huggingface.co/ComfyCrispen/edit_lora/\nf2k_9B_lcs_consist_20260415.safetensors\n -> models/loras\n\nas well as ComfyUI nodes:\n- RMBG: https://github.com/1038lab/ComfyUI-RMBG\n- rgthree: https://github.com/rgthree/rgthree-comfy\n- Inpaint Crop&Stitch: https://github.com/lquesada/ComfyUI-Inpaint-CropAndStitch"
       },
       "color": "#222",
       "bgcolor": "#000"
@@ -583,7 +575,7 @@
         135.5725307474903
       ],
       "flags": {},
-      "order": 9,
+      "order": 8,
       "mode": 0,
       "properties": {
         "Node name for S&R": "LoraLoader"
@@ -617,12 +609,12 @@
         }
       ],
       "widgets_values": [
-        "f2k_9B_lcs_consist_20260415.safetensors",
+        "Flux.2\\f2k_9B_lcs_consist_20260415.safetensors",
         1,
         1
       ],
       "widgets_values_named": {
-        "lora_name": "f2k_9B_lcs_consist_20260415.safetensors",
+        "lora_name": "Flux.2\\f2k_9B_lcs_consist_20260415.safetensors",
         "strength_model": 1,
         "strength_clip": 1
       }
@@ -697,8 +689,8 @@
         "ver": "0.8.2",
         "models": [
           {
-            "name": "flux-2-klein-base-9b-fp8.safetensors",
-            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9b-fp8/resolve/main/flux-2-klein-base-9b-fp8.safetensors",
+            "name": "flux-2-klein-9b-fp8.safetensors",
+            "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9b-fp8/resolve/main/flux-2-klein-9b-fp8.safetensors",
             "directory": "diffusion_models"
           }
         ],
@@ -721,11 +713,11 @@
         }
       ],
       "widgets_values": [
-        "flux-2-klein-base-9b-fp8.safetensors",
+        "flux-2-klein-9b-fp8.safetensors",
         "default"
       ],
       "widgets_values_named": {
-        "unet_name": "flux-2-klein-base-9b-fp8.safetensors",
+        "unet_name": "flux-2-klein-9b-fp8.safetensors",
         "weight_dtype": "default"
       }
     },
@@ -765,42 +757,6 @@
         "clip_name": "qwen_3_8b.safetensors",
         "type": "flux2",
         "device": "default"
-      }
-    },
-    {
-      "id": 242,
-      "type": "SeedNode",
-      "pos": [
-        456.855854688675,
-        685.9518909135521
-      ],
-      "size": [
-        270,
-        82
-      ],
-      "flags": {},
-      "order": 6,
-      "mode": 0,
-      "properties": {
-        "Node name for S&R": "SeedNode"
-      },
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "seed",
-          "type": "INT",
-          "links": [
-            502
-          ]
-        }
-      ],
-      "widgets_values": [
-        2,
-        "increment"
-      ],
-      "widgets_values_named": {
-        "seed": 2,
-        "control_after_generate": "increment"
       }
     }
   ],
@@ -940,14 +896,6 @@
       228,
       2,
       "MASK"
-    ],
-    [
-      502,
-      242,
-      0,
-      75,
-      6,
-      "INT"
     ]
   ],
   "groups": [],
@@ -992,8 +940,8 @@
               461
             ],
             "pos": [
-              -492.6204659353432,
-              722.7734562720996
+              -492.19430313526254,
+              722.8131307344422
             ]
           },
           {
@@ -1004,8 +952,8 @@
               307
             ],
             "pos": [
-              -492.6204659353432,
-              741.5271086578487
+              -492.19430313526254,
+              741.5980978614774
             ]
           },
           {
@@ -1016,8 +964,8 @@
               308
             ],
             "pos": [
-              -492.6204659353432,
-              760.2807491368798
+              -492.19430313526254,
+              760.3830784561428
             ]
           },
           {
@@ -1030,8 +978,8 @@
               408
             ],
             "pos": [
-              -492.6204659353432,
-              779.0083972504984
+              -492.19430313526254,
+              779.1680455831779
             ]
           },
           {
@@ -1042,8 +990,8 @@
               386
             ],
             "pos": [
-              -492.6204659353432,
-              797.7620496362475
+              -492.19430313526254,
+              797.9530261778433
             ]
           },
           {
@@ -1055,8 +1003,8 @@
             ],
             "label": "prompt",
             "pos": [
-              -492.6204659353432,
-              816.5157139287146
+              -492.19430313526254,
+              816.7380471753994
             ]
           },
           {
@@ -1067,8 +1015,8 @@
               362
             ],
             "pos": [
-              -492.6204659353432,
-              835.2693663144637
+              -492.19430313526254,
+              839.2740860108316
             ]
           },
           {
@@ -1079,8 +1027,8 @@
               363
             ],
             "pos": [
-              -492.6204659353432,
-              857.7685864244341
+              -492.19430313526254,
+              865.5906973986688
             ]
           },
           {
@@ -1091,8 +1039,8 @@
               387
             ],
             "pos": [
-              -492.6204659353432,
-              884.0392832770124
+              -492.19430313526254,
+              891.9074165275478
             ]
           }
         ],
@@ -1107,8 +1055,8 @@
             "localized_name": "IMAGE",
             "label": "image",
             "pos": [
-              2549.28269943137,
-              853.2717101445139
+              2549.280954608143,
+              853.2587679513243
             ]
           },
           {
@@ -1120,8 +1068,8 @@
             ],
             "label": "image_crop",
             "pos": [
-              2549.28269943137,
-              871.9896850148685
+              2549.280954608143,
+              871.9730546239634
             ]
           },
           {
@@ -1133,8 +1081,8 @@
             ],
             "label": "detail_crop",
             "pos": [
-              2549.28269943137,
-              890.6817169520016
+              2549.280954608143,
+              890.6873345881289
             ]
           },
           {
@@ -1146,8 +1094,8 @@
             ],
             "label": "mask_as_image",
             "pos": [
-              2549.28269943137,
-              909.3997155905041
+              2549.280954608143,
+              909.4016078438208
             ]
           }
         ],
@@ -3208,10 +3156,10 @@
     "VHS_MetadataImage": true,
     "VHS_KeepIntermediate": true,
     "ds": {
-      "scale": 1.4641000000000013,
+      "scale": 1.3310000000000015,
       "offset": [
-        698.5744594090784,
-        309.24972516595824
+        617.3757103655225,
+        489.1557485756163
       ]
     }
   },
