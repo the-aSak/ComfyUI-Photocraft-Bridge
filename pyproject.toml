@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-photocraft-bridge"
 description = "Connects ComfyUI to the PhotoCraft image editor: the open document, its selection and a prompt from its notes go into a workflow, the result comes back as a layer. Needs PhotoCraft started with its control channel; the console shows how."
-version = "1.1.1"
+version = "1.1.2"
 license = { file = "LICENSE" }
 dependencies = []
 
